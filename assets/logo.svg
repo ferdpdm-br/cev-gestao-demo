@@ -1,0 +1,11 @@
+<svg viewBox="0 0 300 118" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Camargo e Vieira">
+  <g fill="#141b3c">
+    <!-- C -->
+    <path d="M8 8 H96 V38 H40 V80 H96 V110 H8 Z" />
+    <!-- V -->
+    <path d="M104 8 H136 L156 78 L176 8 H208 L172 110 H140 Z" />
+    <!-- A (com entalhe inferior direito) -->
+    <path d="M232 8 H262 L300 110 H268 L261 90 H233 L226 110 H196 Z M240 66 H254 L247 44 Z" fill-rule="evenodd" />
+    <rect x="276" y="90" width="20" height="20" fill="#ffffff" />
+  </g>
+</svg>
